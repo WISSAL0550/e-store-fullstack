@@ -1,0 +1,15 @@
+# Frontend React
+estore-frontend/node_modules/
+
+# Backend Spring Boot
+estore-backend/target/
+estore-backend/data/
+
+# Fichiers IntelliJ
+.idea/
+**/.idea/
+
+# Fichiers d'environnement sensibles
+.env
+estore-frontend/.env
+estore-backend/.env
